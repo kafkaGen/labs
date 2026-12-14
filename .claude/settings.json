@@ -1,0 +1,20 @@
+{
+  "enabledPlugins": {
+    "automode@automode": true,
+    "flightdeck@claude-flightdeck": true
+  },
+  "extraKnownMarketplaces": {
+    "automode": {
+      "source": {
+        "source": "github",
+        "repo": "mralexivy/AutoMode"
+      }
+    },
+    "claude-flightdeck": {
+      "source": {
+        "source": "github",
+        "repo": "scasella/claude-flightdeck"
+      }
+    }
+  }
+}
